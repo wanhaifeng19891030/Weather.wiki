@@ -35,5 +35,5 @@ BAIDULBS
 QuciiSDK
 
 效果图展示
-![](C:\Users\admin\Desktop\aa.png)
+![](https://github.com/wanhaifeng19891030/Weather/blob/master/%E6%95%88%E6%9E%9C%E5%9B%BE.png)
 
